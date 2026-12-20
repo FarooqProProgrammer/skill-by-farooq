@@ -1,0 +1,25 @@
+{
+  "repos": [
+    "anthropics/skills",
+    "obra/superpowers",
+    "coreyhaines31/marketingskills",
+    "K-Dense-AI/scientific-agent-skills",
+    "obsidianmd/obsidian-skills",
+    "wshobson/agents",
+    "VoltAgent/claude-code-skills",
+    "alirezarezvani/claude-skills",
+    "JimLiu/baoyu-skills",
+    "OthmanAdi/planning-with-files",
+    "Orchestra-Research/AI-Research-SKILLs",
+    "travisvn/awesome-claude-skills",
+    "ComposioHQ/awesome-claude-skills",
+    "vercel-labs/agent-skills",
+    "openai/skills",
+    "huggingface/skills",
+    "trailofbits/skills",
+    "getsentry/skills",
+    "cloudflare/skills",
+    "microsoft/skills",
+    "FarooqProProgrammer/skill-by-farooq"
+  ]
+}

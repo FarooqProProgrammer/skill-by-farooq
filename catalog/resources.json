@@ -1,0 +1,465 @@
+{
+ "generatedAt": "2026-12-20T11:30:38.829Z",
+ "count": 51,
+ "resources": [
+  {
+   "id": "mcp-server:modelcontextprotocol/servers",
+   "kind": "mcp-server",
+   "name": "servers",
+   "repo": "modelcontextprotocol/servers",
+   "description": "Official reference MCP servers (filesystem, git, fetch, memory, etc.)",
+   "category": "Integrations",
+   "url": "https://github.com/modelcontextprotocol/servers"
+  },
+  {
+   "id": "mcp-server:modelcontextprotocol/registry",
+   "kind": "mcp-server",
+   "name": "registry",
+   "repo": "modelcontextprotocol/registry",
+   "description": "Official community registry of MCP servers",
+   "category": "Directory",
+   "url": "https://github.com/modelcontextprotocol/registry"
+  },
+  {
+   "id": "mcp-server:punkpeye/awesome-mcp-servers",
+   "kind": "mcp-server",
+   "name": "awesome-mcp-servers",
+   "repo": "punkpeye/awesome-mcp-servers",
+   "description": "Large curated list of MCP servers by category",
+   "category": "Directory",
+   "url": "https://github.com/punkpeye/awesome-mcp-servers"
+  },
+  {
+   "id": "mcp-server:appcypher/awesome-mcp-servers",
+   "kind": "mcp-server",
+   "name": "awesome-mcp-servers",
+   "repo": "appcypher/awesome-mcp-servers",
+   "description": "Curated list of MCP servers",
+   "category": "Directory",
+   "url": "https://github.com/appcypher/awesome-mcp-servers"
+  },
+  {
+   "id": "mcp-server:wong2/awesome-mcp-servers",
+   "kind": "mcp-server",
+   "name": "awesome-mcp-servers",
+   "repo": "wong2/awesome-mcp-servers",
+   "description": "Curated list of MCP servers",
+   "category": "Directory",
+   "url": "https://github.com/wong2/awesome-mcp-servers"
+  },
+  {
+   "id": "mcp-server:github/github-mcp-server",
+   "kind": "mcp-server",
+   "name": "github-mcp-server",
+   "repo": "github/github-mcp-server",
+   "description": "Official GitHub MCP server: repos, issues, PRs, actions",
+   "category": "Software Development",
+   "url": "https://github.com/github/github-mcp-server"
+  },
+  {
+   "id": "mcp-server:microsoft/playwright-mcp",
+   "kind": "mcp-server",
+   "name": "playwright-mcp",
+   "repo": "microsoft/playwright-mcp",
+   "description": "Browser automation MCP server using Playwright",
+   "category": "Web & Browser",
+   "url": "https://github.com/microsoft/playwright-mcp"
+  },
+  {
+   "id": "mcp-server:ChromeDevTools/chrome-devtools-mcp",
+   "kind": "mcp-server",
+   "name": "chrome-devtools-mcp",
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "description": "Chrome DevTools MCP for debugging and performance",
+   "category": "Web & Browser",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+   "id": "mcp-server:upstash/context7",
+   "kind": "mcp-server",
+   "name": "context7",
+   "repo": "upstash/context7",
+   "description": "Up-to-date library documentation for LLMs",
+   "category": "Software Development",
+   "url": "https://github.com/upstash/context7"
+  },
+  {
+   "id": "mcp-server:makenotion/notion-mcp-server",
+   "kind": "mcp-server",
+   "name": "notion-mcp-server",
+   "repo": "makenotion/notion-mcp-server",
+   "description": "Official Notion MCP server",
+   "category": "Productivity & Planning",
+   "url": "https://github.com/makenotion/notion-mcp-server"
+  },
+  {
+   "id": "mcp-server:cloudflare/mcp-server-cloudflare",
+   "kind": "mcp-server",
+   "name": "mcp-server-cloudflare",
+   "repo": "cloudflare/mcp-server-cloudflare",
+   "description": "Cloudflare MCP servers",
+   "category": "DevOps & Cloud",
+   "url": "https://github.com/cloudflare/mcp-server-cloudflare"
+  },
+  {
+   "id": "mcp-server:awslabs/mcp",
+   "kind": "mcp-server",
+   "name": "mcp",
+   "repo": "awslabs/mcp",
+   "description": "Official AWS MCP servers",
+   "category": "DevOps & Cloud",
+   "url": "https://github.com/awslabs/mcp"
+  },
+  {
+   "id": "mcp-server:hashicorp/terraform-mcp-server",
+   "kind": "mcp-server",
+   "name": "terraform-mcp-server",
+   "repo": "hashicorp/terraform-mcp-server",
+   "description": "Terraform MCP server",
+   "category": "DevOps & Cloud",
+   "url": "https://github.com/hashicorp/terraform-mcp-server"
+  },
+  {
+   "id": "mcp-server:mongodb-js/mongodb-mcp-server",
+   "kind": "mcp-server",
+   "name": "mongodb-mcp-server",
+   "repo": "mongodb-js/mongodb-mcp-server",
+   "description": "MongoDB MCP server",
+   "category": "Data & Analytics",
+   "url": "https://github.com/mongodb-js/mongodb-mcp-server"
+  },
+  {
+   "id": "mcp-server:supabase-community/supabase-mcp",
+   "kind": "mcp-server",
+   "name": "supabase-mcp",
+   "repo": "supabase-community/supabase-mcp",
+   "description": "Supabase MCP server",
+   "category": "Data & Analytics",
+   "url": "https://github.com/supabase-community/supabase-mcp"
+  },
+  {
+   "id": "mcp-server:getsentry/sentry-mcp",
+   "kind": "mcp-server",
+   "name": "sentry-mcp",
+   "repo": "getsentry/sentry-mcp",
+   "description": "Sentry MCP server for error monitoring",
+   "category": "Software Development",
+   "url": "https://github.com/getsentry/sentry-mcp"
+  },
+  {
+   "id": "mcp-server:stripe/agent-toolkit",
+   "kind": "mcp-server",
+   "name": "agent-toolkit",
+   "repo": "stripe/agent-toolkit",
+   "description": "Stripe tools for agents and MCP",
+   "category": "Business & Finance",
+   "url": "https://github.com/stripe/agent-toolkit"
+  },
+  {
+   "id": "mcp-server:jlowin/fastmcp",
+   "kind": "mcp-server",
+   "name": "fastmcp",
+   "repo": "jlowin/fastmcp",
+   "description": "FastMCP: fast Python framework for building MCP servers",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/jlowin/fastmcp"
+  },
+  {
+   "id": "mcp-server:modelcontextprotocol/typescript-sdk",
+   "kind": "mcp-server",
+   "name": "typescript-sdk",
+   "repo": "modelcontextprotocol/typescript-sdk",
+   "description": "Official MCP TypeScript SDK",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk"
+  },
+  {
+   "id": "mcp-server:modelcontextprotocol/python-sdk",
+   "kind": "mcp-server",
+   "name": "python-sdk",
+   "repo": "modelcontextprotocol/python-sdk",
+   "description": "Official MCP Python SDK",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/modelcontextprotocol/python-sdk"
+  },
+  {
+   "id": "agent:VoltAgent/awesome-claude-code-subagents",
+   "kind": "agent",
+   "name": "awesome-claude-code-subagents",
+   "repo": "VoltAgent/awesome-claude-code-subagents",
+   "description": "100+ Claude Code subagent definitions",
+   "category": "Software Development",
+   "url": "https://github.com/VoltAgent/awesome-claude-code-subagents"
+  },
+  {
+   "id": "agent:wshobson/agents",
+   "kind": "agent",
+   "name": "agents",
+   "repo": "wshobson/agents",
+   "description": "Subagents, skills and plugins for Claude Code",
+   "category": "Software Development",
+   "url": "https://github.com/wshobson/agents"
+  },
+  {
+   "id": "agent:hesreallyhim/awesome-claude-code",
+   "kind": "agent",
+   "name": "awesome-claude-code",
+   "repo": "hesreallyhim/awesome-claude-code",
+   "description": "Curated list of Claude Code commands, agents, workflows",
+   "category": "Directory",
+   "url": "https://github.com/hesreallyhim/awesome-claude-code"
+  },
+  {
+   "id": "agent:VoltAgent/awesome-agent-skills",
+   "kind": "agent",
+   "name": "awesome-agent-skills",
+   "repo": "VoltAgent/awesome-agent-skills",
+   "description": "Curated list of agent skills",
+   "category": "Directory",
+   "url": "https://github.com/VoltAgent/awesome-agent-skills"
+  },
+  {
+   "id": "agent:langchain-ai/langgraph",
+   "kind": "agent",
+   "name": "langgraph",
+   "repo": "langchain-ai/langgraph",
+   "description": "Stateful multi-agent orchestration framework",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/langchain-ai/langgraph"
+  },
+  {
+   "id": "agent:crewAIInc/crewAI",
+   "kind": "agent",
+   "name": "crewAI",
+   "repo": "crewAIInc/crewAI",
+   "description": "Role-playing multi-agent framework",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/crewAIInc/crewAI"
+  },
+  {
+   "id": "agent:microsoft/autogen",
+   "kind": "agent",
+   "name": "autogen",
+   "repo": "microsoft/autogen",
+   "description": "Multi-agent conversation framework",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/microsoft/autogen"
+  },
+  {
+   "id": "agent:openai/openai-agents-python",
+   "kind": "agent",
+   "name": "openai-agents-python",
+   "repo": "openai/openai-agents-python",
+   "description": "OpenAI Agents SDK",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/openai/openai-agents-python"
+  },
+  {
+   "id": "agent:anthropics/claude-agent-sdk-python",
+   "kind": "agent",
+   "name": "claude-agent-sdk-python",
+   "repo": "anthropics/claude-agent-sdk-python",
+   "description": "Claude Agent SDK for Python",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python"
+  },
+  {
+   "id": "agent:anthropics/claude-code",
+   "kind": "agent",
+   "name": "claude-code",
+   "repo": "anthropics/claude-code",
+   "description": "Claude Code CLI",
+   "category": "Software Development",
+   "url": "https://github.com/anthropics/claude-code"
+  },
+  {
+   "id": "agent:Significant-Gravitas/AutoGPT",
+   "kind": "agent",
+   "name": "AutoGPT",
+   "repo": "Significant-Gravitas/AutoGPT",
+   "description": "Autonomous AI agent platform",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/Significant-Gravitas/AutoGPT"
+  },
+  {
+   "id": "agent:FoundationAgents/MetaGPT",
+   "kind": "agent",
+   "name": "MetaGPT",
+   "repo": "FoundationAgents/MetaGPT",
+   "description": "Multi-agent software company framework",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/FoundationAgents/MetaGPT"
+  },
+  {
+   "id": "agent:e2b-dev/awesome-ai-agents",
+   "kind": "agent",
+   "name": "awesome-ai-agents",
+   "repo": "e2b-dev/awesome-ai-agents",
+   "description": "Curated list of AI agents",
+   "category": "Directory",
+   "url": "https://github.com/e2b-dev/awesome-ai-agents"
+  },
+  {
+   "id": "agent:huggingface/smolagents",
+   "kind": "agent",
+   "name": "smolagents",
+   "repo": "huggingface/smolagents",
+   "description": "Lightweight agents library",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/huggingface/smolagents"
+  },
+  {
+   "id": "workflow:n8n-io/n8n",
+   "kind": "workflow",
+   "name": "n8n",
+   "repo": "n8n-io/n8n",
+   "description": "Workflow automation platform with AI",
+   "category": "Automation",
+   "url": "https://github.com/n8n-io/n8n"
+  },
+  {
+   "id": "workflow:Zie619/n8n-workflows",
+   "kind": "workflow",
+   "name": "n8n-workflows",
+   "repo": "Zie619/n8n-workflows",
+   "description": "Large collection of n8n workflows",
+   "category": "Automation",
+   "url": "https://github.com/Zie619/n8n-workflows"
+  },
+  {
+   "id": "workflow:enescingoz/awesome-n8n-templates",
+   "kind": "workflow",
+   "name": "awesome-n8n-templates",
+   "repo": "enescingoz/awesome-n8n-templates",
+   "description": "Collection of n8n templates",
+   "category": "Automation",
+   "url": "https://github.com/enescingoz/awesome-n8n-templates"
+  },
+  {
+   "id": "workflow:langgenius/dify",
+   "kind": "workflow",
+   "name": "dify",
+   "repo": "langgenius/dify",
+   "description": "LLM app and workflow platform",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/langgenius/dify"
+  },
+  {
+   "id": "workflow:FlowiseAI/Flowise",
+   "kind": "workflow",
+   "name": "Flowise",
+   "repo": "FlowiseAI/Flowise",
+   "description": "Drag-and-drop LLM flow builder",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/FlowiseAI/Flowise"
+  },
+  {
+   "id": "workflow:langflow-ai/langflow",
+   "kind": "workflow",
+   "name": "langflow",
+   "repo": "langflow-ai/langflow",
+   "description": "Visual builder for agents and workflows",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/langflow-ai/langflow"
+  },
+  {
+   "id": "workflow:activepieces/activepieces",
+   "kind": "workflow",
+   "name": "activepieces",
+   "repo": "activepieces/activepieces",
+   "description": "Open-source automation with MCP support",
+   "category": "Automation",
+   "url": "https://github.com/activepieces/activepieces"
+  },
+  {
+   "id": "workflow:windmill-labs/windmill",
+   "kind": "workflow",
+   "name": "windmill",
+   "repo": "windmill-labs/windmill",
+   "description": "Scripts, workflows and internal tools",
+   "category": "Automation",
+   "url": "https://github.com/windmill-labs/windmill"
+  },
+  {
+   "id": "workflow:kestra-io/kestra",
+   "kind": "workflow",
+   "name": "kestra",
+   "repo": "kestra-io/kestra",
+   "description": "Event-driven orchestration platform",
+   "category": "Automation",
+   "url": "https://github.com/kestra-io/kestra"
+  },
+  {
+   "id": "workflow:PrefectHQ/prefect",
+   "kind": "workflow",
+   "name": "prefect",
+   "repo": "PrefectHQ/prefect",
+   "description": "Python workflow orchestration",
+   "category": "Data & Analytics",
+   "url": "https://github.com/PrefectHQ/prefect"
+  },
+  {
+   "id": "workflow:apache/airflow",
+   "kind": "workflow",
+   "name": "airflow",
+   "repo": "apache/airflow",
+   "description": "Workflow scheduling and monitoring",
+   "category": "Data & Analytics",
+   "url": "https://github.com/apache/airflow"
+  },
+  {
+   "id": "workflow:temporalio/temporal",
+   "kind": "workflow",
+   "name": "temporal",
+   "repo": "temporalio/temporal",
+   "description": "Durable execution workflow engine",
+   "category": "Software Development",
+   "url": "https://github.com/temporalio/temporal"
+  },
+  {
+   "id": "workflow:anthropics/claude-code-action",
+   "kind": "workflow",
+   "name": "claude-code-action",
+   "repo": "anthropics/claude-code-action",
+   "description": "Claude Code GitHub Action",
+   "category": "DevOps & Cloud",
+   "url": "https://github.com/anthropics/claude-code-action"
+  },
+  {
+   "id": "workflow:anthropics/claude-cookbooks",
+   "kind": "workflow",
+   "name": "claude-cookbooks",
+   "repo": "anthropics/claude-cookbooks",
+   "description": "Claude cookbooks and recipes",
+   "category": "AI & Machine Learning",
+   "url": "https://github.com/anthropics/claude-cookbooks"
+  },
+  {
+   "id": "skill-list:ComposioHQ/awesome-claude-skills",
+   "kind": "skill-list",
+   "name": "awesome-claude-skills",
+   "repo": "ComposioHQ/awesome-claude-skills",
+   "description": "Curated Claude skills",
+   "category": "Directory",
+   "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+  },
+  {
+   "id": "skill-list:travisvn/awesome-claude-skills",
+   "kind": "skill-list",
+   "name": "awesome-claude-skills",
+   "repo": "travisvn/awesome-claude-skills",
+   "description": "Curated Claude skills",
+   "category": "Directory",
+   "url": "https://github.com/travisvn/awesome-claude-skills"
+  },
+  {
+   "id": "skill-list:BehiSecc/awesome-claude-skills",
+   "kind": "skill-list",
+   "name": "awesome-claude-skills",
+   "repo": "BehiSecc/awesome-claude-skills",
+   "description": "Curated Claude skills",
+   "category": "Directory",
+   "url": "https://github.com/BehiSecc/awesome-claude-skills"
+  }
+ ]
+}

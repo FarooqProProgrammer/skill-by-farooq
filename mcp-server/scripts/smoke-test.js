@@ -1,0 +1,15 @@
+import { Client } from "@modelcontextprotocol/sdk/client/index.js";
+import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
+const t = new StdioClientTransport({ command: "node", args: ["src/server.js"] });
+const c = new Client({ name: "t", version: "0" });
+await c.connect(t);
+console.log((await c.listTools()).tools.map(x => x.name).join(", "));
+const call = async (name, args) => JSON.parse((await c.callTool({ name, arguments: args })).content[0].text);
+console.log((await call("list_categories", {})).categories.slice(0, 5));
+console.log((await call("search_skills", { query: "pdf", limit: 3 })).items.map(i => i.id));
+console.log((await call("list_resources", { kind: "mcp-server" })).total);
+await call("get_skill", { id: "anthropics/skills:skills/pdf" });
+console.log((await call("list_recent_skills", {})).skills);
+const pr = await c.getPrompt({ name: "load-project-skills", arguments: {} });
+console.log((await c.listPrompts()).prompts.map(p => p.name), pr.messages[0].content.text.slice(0, 120));
+await c.close();

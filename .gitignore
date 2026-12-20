@@ -1,0 +1,4 @@
+node_modules/
+mcp-server/dist/
+mcp-server/catalog-bundled/
+mcp-server/resources.src.json.bak
