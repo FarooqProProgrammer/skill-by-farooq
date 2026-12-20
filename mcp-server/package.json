@@ -1,0 +1,25 @@
+{
+  "name": "skill-by-farooq-mcp",
+  "version": "1.1.0",
+  "description": "MCP server that lists and searches a curated catalog of agent skills by category and functionality",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "skill-by-farooq": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "sync": "node scripts/sync-catalog.js",
+    "test": "node scripts/smoke-test.js",
+    "build:exe": "node scripts/build-exe.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.26.3",
+    "esbuild": "^0.28.2"
+  }
+}

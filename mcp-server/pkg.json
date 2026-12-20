@@ -1,0 +1,1 @@
+{ "name": "skill-by-farooq", "bin": "dist/cli.cjs", "pkg": { "assets": ["catalog-bundled/*.json"], "outputPath": "dist" } }
